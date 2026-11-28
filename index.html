@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0A0C11">
+<title>الرضا كيبورد — كيبورد عربي وإنجليزي بمساعد AI وترجمة وحافظة</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  body{
+    margin:0;background:#0A0C11;color:#F2F5FA;
+    font-family:Tajawal,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+    line-height:1.75;overflow-x:hidden;
+  }
+  body::before{
+    content:"";position:fixed;inset:0;pointer-events:none;
+    background:
+      radial-gradient(120% 50% at 50% -10%,rgba(0,224,184,.16),transparent 62%),
+      radial-gradient(90% 45% at 100% 100%,rgba(122,92,255,.14),transparent 62%);
+  }
+  .wrap{position:relative;max-width:520px;margin:0 auto;padding:28px 20px 60px}
+  .logo{
+    width:64px;height:64px;border-radius:20px;display:grid;place-items:center;margin:0 auto 16px;
+    background:linear-gradient(140deg,#00E0B8,#4AD8FF 55%,#7A5CFF);
+    box-shadow:0 12px 32px rgba(0,224,184,.28);
+  }
+  h1{
+    font-size:26px;margin:0 0 6px;text-align:center;font-weight:700;
+    background:linear-gradient(90deg,#EAF7F3,#9FE8D8 45%,#B7A9FF);
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+  }
+  .lead{text-align:center;color:#8A93A6;font-size:14px;margin:0 0 22px}
+  .dl{
+    display:block;text-align:center;text-decoration:none;
+    padding:17px 20px;border-radius:18px;font-size:17px;font-weight:700;color:#04120E;
+    background:linear-gradient(135deg,#25E39A,#00E0B8 60%,#5AD1FF);
+    box-shadow:0 12px 30px rgba(0,224,184,.3);
+  }
+  .dl:active{transform:scale(.985)}
+  .meta{text-align:center;font-size:12px;color:#6B7488;margin-top:10px}
+  .card{
+    background:linear-gradient(180deg,rgba(255,255,255,.05),rgba(255,255,255,.02));
+    border:1px solid rgba(255,255,255,.07);border-radius:20px;padding:18px;margin-top:16px;
+  }
+  h2{font-size:15px;margin:0 0 12px;color:#DCE4EF}
+  ul{margin:0;padding:0 18px 0 0;font-size:13.5px;color:#AEB7C7}
+  li{margin-bottom:9px}
+  li b{color:#E6ECF5;font-weight:700}
+  .shot{width:100%;border-radius:18px;border:1px solid rgba(255,255,255,.08);display:block;margin-top:16px}
+  .steps{counter-reset:s;list-style:none;padding:0}
+  .steps li{counter-increment:s;position:relative;padding-right:34px;margin-bottom:12px;font-size:13.5px;color:#AEB7C7}
+  .steps li::before{
+    content:counter(s);position:absolute;right:0;top:2px;width:22px;height:22px;border-radius:50%;
+    background:rgba(0,224,184,.14);color:#6FF0D3;font-size:12px;font-weight:700;
+    display:grid;place-items:center;
+  }
+  .note{font-size:12.5px;color:#8A93A6}
+  .note b{color:#C6CFDE}
+  .foot{text-align:center;font-size:11.5px;color:#5F6779;margin-top:24px}
+  .foot a{color:#7C8698}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="logo">
+    <svg viewBox="0 0 24 24" width="32" height="32" fill="#04120E" fill-rule="evenodd">
+      <path d="M4,5 L20,5 A2,2 0 0 1 22,7 L22,17 A2,2 0 0 1 20,19 L4,19 A2,2 0 0 1 2,17 L2,7 A2,2 0 0 1 4,5 Z M4.5,8 L6.5,8 L6.5,10 L4.5,10 Z M7.5,8 L9.5,8 L9.5,10 L7.5,10 Z M10.5,8 L12.5,8 L12.5,10 L10.5,10 Z M13.5,8 L15.5,8 L15.5,10 L13.5,10 Z M16.5,8 L18.5,8 L18.5,10 L16.5,10 Z M4.5,11.5 L6.5,11.5 L6.5,13.5 L4.5,13.5 Z M7.5,11.5 L9.5,11.5 L9.5,13.5 L7.5,13.5 Z M10.5,11.5 L12.5,11.5 L12.5,13.5 L10.5,13.5 Z M13.5,11.5 L15.5,11.5 L15.5,13.5 L13.5,13.5 Z M16.5,11.5 L18.5,11.5 L18.5,13.5 L16.5,13.5 Z M4.5,15 L6.5,15 L6.5,17 L4.5,17 Z M7.5,15 L16.5,15 L16.5,17 L7.5,17 Z M17.5,15 L19.5,15 L19.5,17 L17.5,17 Z"/>
+    </svg>
+  </div>
+
+  <h1>الرضا كيبورد</h1>
+  <p class="lead">كيبورد عربي وإنجليزي بشكل مألوف، فيه حافظة وترجمة فورية ومساعد كتابة AI ومايك للكلام.</p>
+
+  <a class="dl" href="https://github.com/redaelafifi-maker/alreda-keyboard/releases/download/v1.0/alredakeyboard-1.0.apk">حمّل التطبيق (APK)</a>
+  <div class="meta">نسخة 1.0 · ٣١ كيلوبايت · أندرويد 8 وأحدث · مجاني بالكامل</div>
+
+  <img class="shot" src="shot-ar.png" alt="الكيبورد العربي">
+  <img class="shot" src="shot-ai.png" alt="مساعد الكتابة AI">
+
+  <div class="card">
+    <h2>إيه اللي جوه الكيبورد</h2>
+    <ul>
+      <li><b>نفس شكل كيبورد موبايلك</b> — ترتيب الحروف العربي زي اللي متعود عليه بالظبط، مع سطر أرقام فوق، وزرار مسافة فيه مايك.</li>
+      <li><b>عربي وإنجليزي بضغطة</b> — زرار En/ع في الشريط اللي فوق بيبدّل اللغة فورًا.</li>
+      <li><b>الحافظة</b> — بتحفظ آخر ٣٠ نص اتنسخوا والكيبورد مفتوح، تضغط على أي واحد يتلصق مكان الكتابة.</li>
+      <li><b>ترجمة فورية</b> — اكتب أو الصق أي كلام وهو يترجمه عربي ↔ إنجليزي، وبضغطة يدخل مكان الكتابة.</li>
+      <li><b>مساعد كتابة AI</b> — «رد مهذب»، «رد بالمصري»، «صحّح الكتابة»، «اختصر»، «اشرح أكتر»، «ترجم إنجليزي»، أو اكتب طلبك بنفسك.</li>
+      <li><b>مايك للكلام</b> — دوس مطول على المسافة (أو زرار 🎤 فوق) واتكلم عربي مصري، وهو يكتب.</li>
+      <li><b>إيموجي ورموز</b> — زرار 😊 ولوحة رموز كاملة.</li>
+      <li><b>خفيف وسريع</b> — حجمه ٣١ كيلوبايت بس، مفيهوش إعلانات ولا اشتراكات.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>طريقة التثبيت والتشغيل</h2>
+    <ol class="steps">
+      <li>افتح الصفحة دي من الموبايل على كروم، واضغط زر التحميل.</li>
+      <li>لو ظهر تحذير إن الملف من مصدر غير معروف، اختار <b>«تنزيل على أي حال»</b>.</li>
+      <li>افتح الملف اللي نزل وثبّته، ولو الموبايل سأل اسمح بالتثبيت من المصدر ده.</li>
+      <li>افتح تطبيق «الرضا كيبورد» من قائمة التطبيقات، واضغط <b>«١ · فعّل الرضا كيبورد»</b> وشغّله من قائمة لوحات المفاتيح.</li>
+      <li>ارجع للتطبيق واضغط <b>«٢ · اختاره كيبوردك الحالي»</b> واختار الرضا كيبورد.</li>
+      <li>جاهز — هيطلعلك في أي خانة كتابة.</li>
+    </ol>
+    <p class="note">أي كيبورد جديد محتاج الخطوتين دول من إعدادات الموبايل، دي طريقة أندرويد نفسها مش عيب في التطبيق.</p>
+  </div>
+
+  <div class="card">
+    <h2>اللي الكيبورد مش بيعمله (بصراحة)</h2>
+    <ul class="note">
+      <li><b>الترجمة والـ AI محتاجين نت.</b> والنص اللي بتبعته فيهم بيروح لخدمة مجانية (MyMemory للترجمة وPollinations للذكاء الاصطناعي) عشان يتعالج ويرجعلك — متبعتش فيهم كلمات سر أو أرقام بطاقات.</li>
+      <li><b>الحافظة بتسجل وهو الكيبورد مفتوح بس.</b> ده قيد أندرويد نفسه: مفيش تطبيق يقدر يقرا الحافظة وهو في الخلفية. لو نسخت حاجة والكيبورد مقفول، افتح أي خانة كتابة وهتلاقي آخر نسخة مستنية.</li>
+      <li><b>مفيهوش اقتراحات كلمات ولا تصحيح تلقائي أثناء الكتابة.</b> التصحيح موجود بس بضغطة من مساعد الـ AI.</li>
+      <li><b>المايك بيشتغل بخدمة جوجل للتعرف على الكلام</b> اللي على موبايلك، ومحتاج نت في أغلب الموبايلات.</li>
+      <li><b>الكتابة العادية والإيموجي والحافظة شغالين من غير نت خالص.</b></li>
+    </ul>
+  </div>
+
+  <img class="shot" src="shot-tr.png" alt="الترجمة الفورية">
+  <img class="shot" src="shot-clip.png" alt="الحافظة">
+  <img class="shot" src="shot-en.png" alt="الكيبورد الإنجليزي">
+
+  <div class="foot">
+    الرضا كيبورد · نسخة 1.0 · كود مفتوح على
+    <a href="https://github.com/redaelafifi-maker/alreda-keyboard">جيت هاب</a>
+  </div>
+</div>
+</body>
+</html>
