@@ -4,7 +4,7 @@
 
 **صفحة التحميل:** https://redaelafifi-maker.github.io/alreda-keyboard/
 
-**ملف التطبيق (APK):** من صفحة [الإصدارات](../../releases/latest) — `alredakeyboard-1.0.apk`
+**ملف التطبيق (APK):** من صفحة [الإصدارات](../../releases/latest) — `alredakeyboard-1.1.apk`
 
 ## المميزات
 - نفس ترتيب الكيبورد العربي المتعود عليه (سطر أرقام فوق، ض ص ث ق ف غ ع ه خ ح ج د…)، مع كيبورد إنجليزي QWERTY، وتبديل اللغة بضغطة من الشريط العلوي.
